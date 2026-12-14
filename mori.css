@@ -1,0 +1,35 @@
+:root{--ink:#f7ecdb;--bg:#141010;--accent:#bc2a1e;--on:#fff9ee;--red:#ff7156;--r:0;--shade:#0b0604c9}
+.mark,h1,h2,h3{font-family:var(--serif)}
+header.wrap{width:92%;border:none}
+.mark{font-size:28px}
+header .btn{border:1px solid var(--red);background:var(--clear)}
+.night{width:92%;margin:auto;background:url(fish.png) 60% center/cover;display:flex;flex-direction:column;justify-content:space-between;align-items:start;min-height:clamp(540px,79svh,960px);position:relative;isolation:isolate}
+.night:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--shade),var(--clear) 66%)}
+.poster{position:relative;padding-left:4vw;margin:auto 0}
+.seal{position:absolute;top:0;right:-2.3em;background:var(--accent);writing-mode:vertical-rl;font-size:clamp(18px,2vw,36px);padding:12px 4px;line-height:1.25;rotate:4deg}
+h1{font-size:clamp(124px,18vw,336px);letter-spacing:-.065em;line-height:.9;margin-left:-.045em}
+.night p{font:italic clamp(24px,2.2vw,44px) var(--serif);color:var(--ink);margin-top:20px}
+.evening{margin:0 0 4vw 4vw;gap:28px}
+.evening button{padding:18px 26px}
+h2{margin-bottom:28px}
+.menuHead{display:flex;justify-content:space-between;align-items:baseline;color:var(--red)}
+.menuHead h2{font-size:clamp(64px,9vw,140px)}
+.menuHead span{font-size:clamp(24px,3vw,54px)}
+.book{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:6%;margin-top:48px;align-items:start}
+#special{position:sticky;top:24px}
+#special [role=img]{background:url(photos.png) .5% 50%/304% auto;aspect-ratio:1;margin-bottom:16px}
+#special span{font:24px var(--serif)}
+#filters{align-items:end;margin-bottom:16px}
+#filters .row{display:flex;align-items:center;min-height:48px}
+input{accent-color:var(--red);width:20px;height:20px}
+#dishes{min-width:0}
+article{border-top:1px solid var(--line);padding:24px 0}
+article p{margin:8px 0}article small{color:var(--red)}
+#story{border-block:1px solid var(--line)}
+#story img{height:100%;min-height:360px}
+#story button{justify-self:start}
+.grid button{aspect-ratio:1;width:100%;background:url(photos.png) var(--pos) 50%/304% auto;border:0}
+.grid button:last-child{grid-column:1/-1;aspect-ratio:3;background:url(bar.png) center/cover}
+dialog .large{aspect-ratio:1;background:url(photos.png) var(--pos) 50%/304% auto;clear:both}
+dialog img{height:auto}
+@media(max-width:760px){header nav{gap:14px}header .btn,header nav a:last-child{display:none}.night{background-position:66% center;min-height:clamp(510px,76svh,740px);box-shadow:inset 0 -340px 140px -130px var(--bg)}.poster{margin:auto 0 28px}.seal{font-size:16px}h1{font-size:30vw}.night p{margin:8px 0}.evening{gap:14px;font-size:14px;margin:0 4vw 20px}.evening button{padding:14px}.book{display:block;margin-top:24px}#special{position:static;margin-bottom:32px}#special [role=img]{aspect-ratio:1.45}#filters label{flex:1 1 43%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid button:last-child{grid-column:auto;aspect-ratio:1}}

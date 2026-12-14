@@ -1,0 +1,32 @@
+:root{--bg:#eee6d6;--ink:#221f19;--accent:#8a381c;--on:#fff9ed;--rail:clamp(245px,24vw,380px)}
+body{font-family:Arial,sans-serif}
+.wrap{width:min(94%,1650px)}
+.logo{font:900 clamp(80px,11vw,190px)/.74 Arial;letter-spacing:-.075em;margin-left:-.065em}
+header{border-color:var(--ink);align-items:end!important;padding:36px 0 24px}
+.byline{margin-right:auto;margin-left:2vw;max-width:16ch;line-height:1.15}
+header nav{margin-right:4vw}
+header button{border:0;padding:0;min-height:24px}
+.cover{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(0,1fr);gap:2%;padding:24px 0 64px}
+.photo{display:block;aspect-ratio:1.36;background:url(stone.png) center/cover}
+.crop{background-image:url(photos.png);background-size:305% auto;background-position:var(--pos) 4%}
+.plate .photo{aspect-ratio:1.74}
+.plate .bar{margin-top:20px;font-size:15px}
+.plate h1{font-size:clamp(28px,3.2vw,58px)}
+.directory{display:grid;grid-template-rows:auto 1fr auto;align-content:space-between;border-left:1px solid var(--ink);padding-left:6%}
+.directory .bar{border-bottom:1px solid var(--ink);padding-bottom:12px}
+.directory .bar>span{font-size:24px;font-variant-numeric:tabular-nums}
+.directory .row button{font-size:24px;line-height:1;padding:6px 12px;border:0}
+.directory p{font-size:clamp(17px,1.52vw,28px);line-height:1.32;letter-spacing:-.02em;color:inherit;padding:20px 0 40px}
+.pick{display:block;padding:0;border:0;text-align:left;width:100%}
+.pick .photo{aspect-ratio:2;margin-bottom:12px}
+section+section{border-top:1px solid var(--ink)}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 24px}
+.grid h3{margin:16px 0 6px}
+#filters{margin:28px 0}
+select{flex:1}
+.split{align-items:start}
+.split p,.text{font-size:clamp(18px,1.8vw,28px);line-height:1.4;letter-spacing:-.02em}
+details{margin-top:20px}summary{font-size:22px}
+dialog{width:min(94%,990px)}dialog .photo{max-width:620px;margin:12px auto}
+@media(max-width:980px){.byline{display:none}}
+@media(max-width:760px){.wrap{width:91%}header nav{width:100%;order:3;justify-content:space-between;margin:8px 0 0}.grid,.cover{grid-template-columns:minmax(0,1fr)}.cover{padding:16px 0 32px;gap:12px}.plate .photo{aspect-ratio:1.04}.plate .bar{font-size:14px;gap:6px}.directory{border:0;padding:0}.directory p{padding:16px 0}.pick{display:grid;grid-template-columns:34% 1fr;gap:16px}.pick .photo{width:100%;margin:0;aspect-ratio:1.5}.logo{font-size:64px}select{flex:auto}#filters{gap:8px}}
